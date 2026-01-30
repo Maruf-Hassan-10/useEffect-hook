@@ -18,7 +18,7 @@ const FetchDataExample = () => {
 
   return (
     <div>
-        <h1 className='text-2xl font-semibold mb-6 text-blue-600'>Data Fetching Form JsonPlaceholder</h1>
+        <h1 className='text-2xl font-bold mb-6 text-blue-600'>Data Fetching Form JsonPlaceholder</h1>
 
         {/* <ul>
             {
@@ -32,7 +32,7 @@ const FetchDataExample = () => {
             {
                 data.map((post, index) => (
                     <div key={index} className='shadow-md hover:shadow-lg p-4 border border-gray-200 rounded-md  hover:-translate-y-2 transition'>
-                        <h2 className='text-xl font-semibold mb-2 text-green-600'>{post.title}</h2>
+                        <h2 className='text-xl font-semibold mb-2 text-green-600'>{post.id}. {post.title}</h2>
                         <p className='text-gray-600'>{post.body}</p>
                     </div>
                 ))
